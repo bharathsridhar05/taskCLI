@@ -9,6 +9,5 @@ public class TaskCliApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(TaskCliApplication.class, args);
 	}
-
-	// 
+	// First line
 }
