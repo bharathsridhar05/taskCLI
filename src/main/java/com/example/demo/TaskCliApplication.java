@@ -19,7 +19,6 @@ public class TaskCliApplication implements CommandLineRunner {
 		springApp.run(args);
 	}
 
-
 	@Override
 	public void run(String[] args) throws Exception {
 
